@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Découvrez Zeinab Shop par SIDIBÉ Zeinab - Votre destination mode, beauté et lifestyle pour femmes élégantes et audacieuses">
+  <title>SIDIBÉ Zeinab - Boutique de Mode & Lifestyle Élégant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #FF6B35; /* Orange vif */
+      --secondary-color: #A7D8C9; /* Vert menthe doux */
+      --accent-color: #FF9A1F; /* Orange doré */
+      --text-color: #333333;
+      --light-text: #5E5E5E;
+      --card-bg: #FFFFFF;
+    }
+    
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-color);
+      text-align: center;
+      padding: 40px 20px;
+      line-height: 1.6;
+      background: linear-gradient(135deg, #FFF5F5 0%, #F8F9FA 100%);
+      position: relative;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ff9a1f' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+      opacity: 0.6;
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    img.logo {
+      max-width: 180px;
+      margin-bottom: 25px;
+      transition: transform 0.3s ease;
+      filter: drop-shadow(0 5px 15px rgba(255, 107, 53, 0.2));
+    }
+
+    img.logo:hover {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary-color);
+      margin-bottom: 15px;
+      font-size: 2.8rem;
+      font-weight: 600;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    p.slogan {
+      font-style: italic;
+      color: var(--primary-color);
+      margin-bottom: 30px;
+      font-size: 1.4rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 500;
+    }
+
+    p.bio {
+      max-width: 750px;
+      margin: 0 auto 50px auto;
+      font-size: 1.2rem;
+      padding: 0 20px;
+      color: var(--light-text);
+    }
+
+    .highlight {
+      color: var(--primary-color);
+      font-weight: 600;
+      position: relative;
+      display: inline-block;
+    }
+
+    .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--secondary-color);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+
+    .highlight:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Reste du CSS inchangé... */
+    .cta-button {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 18px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 30px 0;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      transition: 0.5s;
+    }
+
+    .cta-button:hover::before {
+      left: 100%;
+    }
+
+    .cta-button:hover {
+      background-color: #128C7E;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 50px;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--primary-color);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(255, 107, 53, 0.3);
+    }
+
+    .social-links a:hover {
+      background: var(--accent-color);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(255, 107, 53, 0.4);
+    }
+
+    .social-links img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary-color);
+      margin: 60px 0 30px;
+      font-size: 2rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      width: 50%;
+      height: 3px;
+      background: var(--secondary-color);
+      bottom: -10px;
+      left: 25%;
+      border-radius: 3px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 50px auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 380px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: all 0.4s ease;
+      border: 8px solid var(--card-bg);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      border-color: var(--secondary-color);
+    }
+
+    footer {
+      margin-top: 80px;
+      padding: 25px;
+      color: var(--light-text);
+      font-size: 0.9rem;
+      background-color: var(--secondary-color);
+      border-radius: 10px;
+      position: relative;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary-color), var(--accent-color), var(--primary-color));
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 20px 10px;
+      }
+      
+      .container {
+        padding: 30px 20px;
+      }
+      
+      h1 {
+        font-size: 2.2rem;
+      }
+      
+      .social-links {
+        gap: 15px;
+      }
+      
+      .social-links a {
+        padding: 12px 22px;
+        font-size: 0.9rem;
+      }
+      
+      .cta-button {
+        padding: 15px 30px;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://i.postimg.cc/T2Vqv1G2/Picsart-25-07-13-00-52-12-180-removebg-preview.png" alt="Logo Zeinab Shop" class="logo" />
+
+    <h1>SIDIBÉ Zeinab</h1>
+    <p class="slogan">"L'élégance est une attitude, découvrez la vôtre"</p>
+
+    <p class="bio">
+      Bienvenue dans l'univers <span class="highlight">Zeinab Shop</span> par <span class="highlight">SIDIBÉ Zeinab</span> !<br><br>
+      
+      Passionnée par la mode et le bien-être féminin, j'ai créé cette boutique pour vous offrir des pièces uniques qui célèbrent la féminité dans toute sa diversité. 
+      Chaque vêtement, chaque accessoire a été soigneusement sélectionné pour vous apporter confiance, élégance et originalité.<br><br>
+      
+      Découvrez mes collections qui marient tradition et modernité, où les coupes flatteuses rencontrent des tissus de qualité et des motifs vibrants. 
+      Que vous cherchiez une tenue pour une occasion spéciale ou des pièces du quotidien qui vous ressemblent, vous trouverez ici des créations qui parlent à votre personnalité.<br><br>
+      
+      Au-delà de la mode, je partage régulièrement des conseils beauté, des inspirations lifestyle et des moments de mon quotidien d'entrepreneuse. 
+      Rejoignez notre communauté de femmes inspirantes et laissez-vous guider vers le meilleur de vous-même !
+    </p>
+
+    <a href="https://wa.me/2250700000000" class="cta-button" target="_blank" rel="noopener noreferrer">
+      ✨ Discutons sur WhatsApp ✨
+    </a>
+
+    <h2 class="section-title">Retrouvez-moi sur les réseaux</h2>
+    
+    <div class="social-links">
+      <a href="https://wa.me/2250700000000" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp" />
+        WhatsApp
+      </a>
+      <a href="https://facebook.com/nomutilisateur" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/color/48/000000/facebook.png" alt="Facebook" />
+        Facebook
+      </a>
+      <a href="https://instagram.com/nomutilisateur" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram" />
+        Instagram
+      </a>
+      <a href="https://www.tiktok.com/@wollokazeinabe?_t=ZM-8ygFSqAU9I8&_r=1" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/color/48/000000/tiktok--v1.png" alt="TikTok" />
+        TikTok
+      </a>
+    </div>
+
+    <h2 class="section-title">Mon Univers</h2>
+    
+    <div class="gallery">
+      <img src="https://images.pexels.com/photos/1126997/pexels-photo-1126997.jpeg?auto=compress&cs=tinysrgb&h=400" alt="Collection robes élégantes" />
+      <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&h=400" alt="Accessoires tendance" />
+      <img src="https://images.pexels.com/photos/3186797/pexels-photo-3186797.jpeg?auto=compress&cs=tinysrgb&h=400" alt="Style féminin moderne" />
+    </div>
+    
+    <footer>
+      &copy; 2023 Zeinab Shop - Créations uniques pour femmes extraordinaires
+    </footer>
+  </div>
+</body>
+</html>
